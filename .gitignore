@@ -1,0 +1,15 @@
+# Gros fichiers et données personnelles (plaques) : dans Google Drive, jamais sur GitHub
+data/
+weights/
+videos/
+outputs/
+runs/
+*.pt
+*.mp4
+*.avi
+*.zip
+journal.csv
+annotee.mp4
+confusion_matrix.csv
+__pycache__/
+.ipynb_checkpoints/

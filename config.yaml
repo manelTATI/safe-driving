@@ -1,0 +1,10 @@
+vehicle_weights: yolov8n.pt          # COCO pré-entraîné
+plate_weights: weights/plate.pt      # votre YOLOv8 affiné (export Roboflow)
+cnn_weights: weights/chars_cnn.pt    # votre CNN from scratch
+speed_limit_kmh: 50
+# 4 points au sol dans l'image (pixels) et les mêmes points en mètres.
+# À MESURER pour chaque emplacement de caméra : les valeurs ci-dessous sont des exemples.
+calibration:
+  image_points: [[420, 400], [860, 400], [1180, 700], [100, 700]]
+  world_points: [[0, 20], [7, 20], [7, 0], [0, 0]]
+speed_window_s: 0.5
